@@ -1,0 +1,65 @@
+*,
+*:before
+*:after{
+  padding: 0 5;
+  margin: 0;
+  box-sizing: border-box;
+  }
+body{
+  background: linear-gradient(to right,#ffb3c7, #bde0ff);
+  height: 100vh;
+  }
+.title {
+  text-align: center;
+}
+.title h1 {
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+}
+#Countdown {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+.hidden {
+  display: none;
+}
+.months, .weeks, .days, .hours, .minutes{
+  padding: 20px;
+  border-radius: 12px;
+  min-width: 90px;
+  text-align: center;
+  background-color: #7c3dae;
+  color: #ffb3c7;
+  font-family: roboto, arial, sans-serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+.months, .weeks, .days, .hours, .minutes {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.months:hover, .weeks:hover, .days:hover, .hours:hover, .minutes:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.months, .weeks, .days, .hours, .minutes {
+  animation: pulse 2s ease-in-out infinite;
+}
+body {
+  background: linear-gradient(270deg, #ffc0cb, #b39ddb, #90caf9);
+  background-size: 600% 600%;
+  animation: gradientShift 10s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
